@@ -1,0 +1,32 @@
+{
+  "intro": {
+    "start": "const myName = () =>",
+    "end": "Hey there!, my name is",
+    "speed": 60,
+    "deletionSpeed": 80,
+    "wrapper": "h2",
+    "startDelay": 1000,
+    "deleteDelay": 3000,
+    "restartDelay": 12000
+  },
+
+  "header": {
+    "name": "Akash Kumar.",
+    "usp": "Full-Stack Java Developer & Cloud Engineer"
+  },
+
+  "paragraph": "Full-Stack Java Developer with expertise in building scalable microservices and cloud-native applications using AWS, Docker, and Kubernetes. Achieved 40% latency reduction in production systems and improved security by 90% through OAuth 2.0 and JWT implementation. Delivered 5+ production-ready projects serving 100+ daily active users with 98%+ uptime, including blockchain DApps with Solidity and Ethereum.",
+
+  "buttons": {
+    "primary": {
+      "title": "Hire Me",
+      "url": "mailto:kumarakashjuly30@gmail.com",
+      "leaveSite": false
+    },
+    "secondary": {
+      "title": "LinkedIn",
+      "url": "https://www.linkedin.com/in/akash-kumar30",
+      "leaveSite": "true"
+    }
+  }
+}
